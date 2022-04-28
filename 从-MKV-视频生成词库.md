@@ -1,7 +1,7 @@
 ### 1. 打开从 MKV 生成词库窗口
 
 ![MKV-1](https://user-images.githubusercontent.com/16540656/163660696-dbdff791-d49c-4386-b4d9-36b720cbdcf5.png)
-### 2. 选择 KKV 视频，视频来源于[Sintel](https://durian.blender.org/)，选择字幕，然后点击分析按钮。
+### 2. 选择 MKV 视频，视频来源于[Sintel](https://durian.blender.org/)，选择字幕，然后点击分析按钮。
 ![MKV-2](https://user-images.githubusercontent.com/16540656/163660731-3391e817-acbb-4f51-8407-9770e4afb446.png)
 ### 3. 在预览区可以看到程序生成的单词。有一些太简单的字母和数字，你可以点击左边的过滤词频顺序为0的词。
 ![MKV-3](https://user-images.githubusercontent.com/16540656/163660826-b73bf2a1-a45f-4073-b14f-fd5131b85b96.png)
