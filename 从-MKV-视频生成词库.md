@@ -11,7 +11,7 @@
 ![MKV-5](https://user-images.githubusercontent.com/16540656/166682735-370cf21e-6fe2-4ffc-954f-3ab45239b724.png)
 ### 6. 如果还有你熟悉的词，就只能用鼠标单击单词的右上角的删除按钮删除了。
 ![MKV-6](https://user-images.githubusercontent.com/16540656/166682745-d8c2fe32-11d4-4f41-ae3d-f615da089fe7.png)
-
+### 7. 生成的词库，每个单词最多匹配三条字幕。
 
 
 
