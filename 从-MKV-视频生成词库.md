@@ -1,7 +1,7 @@
 ### 1. 打开从 MKV 生成词库窗口
 
 ![MKV-1](https://user-images.githubusercontent.com/16540656/166682636-f33c9f69-4d14-446e-a2dc-2430cb44213a.png)
-### 2. 选择 MKV 视频，可以拖放文件到窗口快速打开，视频来源于[Sintel](https://www.youtube.com/watch?v=eRsGyueVLvQ)，选择字幕，然后点击分析按钮。
+### 2. 选择 MKV 视频，也可以拖放文件到窗口快速打开，然后点击分析按钮。视频来源于[Sintel](https://www.youtube.com/watch?v=eRsGyueVLvQ)
 ![MKV-2](https://user-images.githubusercontent.com/16540656/166683557-39242edd-ef77-446f-a8c0-1ac663db3ff2.png)
 ### 3. 在预览区可以看到程序生成的单词。有一些太简单的字母和数字，你可以点击左边的过滤词频顺序为0的词。
 ![MKV-3](https://user-images.githubusercontent.com/16540656/166682718-696bf963-e64f-4169-850e-c182486f8f63.png)
