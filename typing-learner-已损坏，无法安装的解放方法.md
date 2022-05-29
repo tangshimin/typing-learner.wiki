@@ -20,7 +20,7 @@
 如果你之前已经设置了 **任何来源**，也要打开 **安全性与隐私**  >  **通用**  > 点击左下角的锁，**把锁解开** ，然后再打开终端输入以下命令：
 
    ```shell
-   sudo xattr -rd com.apple.quarantine /Applications/qwerty-learner.app
+   sudo xattr -rd com.apple.quarantine /Applications/typing-learner.app
    ```
 
    输入密码，按回车。
