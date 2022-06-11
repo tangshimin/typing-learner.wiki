@@ -3,4 +3,6 @@
 # 下载英语字幕和视频
 youtube-dl.exe --sub-lang en --convert-subs srt --write-sub URL
 ```
-[youtube-dl-gui](https://github.com/jely2002/youtube-dl-gui)
+[Open Video Downloader](https://github.com/jely2002/youtube-dl-gui)
+
+[下载 YouTube 视频](https://zh.wikihow.com/%E4%B8%8B%E8%BD%BDYouTube%E8%A7%86%E9%A2%91)
