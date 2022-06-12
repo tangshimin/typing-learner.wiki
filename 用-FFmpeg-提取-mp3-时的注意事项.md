@@ -6,4 +6,4 @@ Estimating duration from bitrate, this may be inaccurate
 ```shell
 ffmpeg -i input.mp4 output.mp3
 ```
-使用格式工厂提取 mp3，提取的 mp3 时长与视频的时长相同，ffmpeg 应该也可以，但是查文档，测试命令。
+使用格式工厂提取 mp3，提取的 mp3 时长与视频的时长相同，ffmpeg 应该也可以，但是需要查文档，测试命令。
