@@ -2,8 +2,8 @@
 ```
 Estimating duration from bitrate, this may be inaccurate
 ```
-还有直接使用这一条命令提取 mp3
+还有直接使用这一条命令提取 mp3, mp3 的时长可能和 mp4 的时长不一致。
 ```shell
 ffmpeg -i input.mp4 output.mp3
 ```
-MP3 的时长可能和 MP4 的时长不一致。
+使用格式工厂提取 mp3，提取的 mp3 时长与视频的时长相同，ffmpeg 应该也可以，但是查文档，测试命令。
