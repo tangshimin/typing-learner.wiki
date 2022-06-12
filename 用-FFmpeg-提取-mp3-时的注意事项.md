@@ -1,4 +1,4 @@
-用 FFmpeg 转换音频格式时，需要注意这一条日志，这条日志表示输出时长和输入的时长可能会不一致。
+用 FFmpeg 转换音频格式时，需要注意这一条日志，这条日志表示输出的时长和输入的时长可能会不一致。
 ```
 Estimating duration from bitrate, this may be inaccurate
 ```
@@ -6,4 +6,4 @@ Estimating duration from bitrate, this may be inaccurate
 ```shell
 ffmpeg -i input.mp4 output.mp3
 ```
-输出时长和视频的时长可能会不一致。
+MP3 的时长可能和 MP4 的时长不一致。
