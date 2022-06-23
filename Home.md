@@ -5,3 +5,6 @@
 [从字幕生成词库](https://github.com/tangshimin/typing-learner/wiki/%E4%BB%8E%E5%AD%97%E5%B9%95%E7%94%9F%E6%88%90%E8%AF%8D%E5%BA%93)
 
 [从 MKV 视频生成词库](https://github.com/tangshimin/typing-learner/wiki/%E4%BB%8E-MKV-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E8%AF%8D%E5%BA%93)
+[YouTube 视频下载](https://github.com/tangshimin/typing-learner/wiki/YouTube-%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD)
+
+[用 FFmpeg 提取 MP3 注意事项](https://github.com/tangshimin/typing-learner/wiki/%E7%94%A8-FFmpeg-%E6%8F%90%E5%8F%96-mp3-%E6%97%B6%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
