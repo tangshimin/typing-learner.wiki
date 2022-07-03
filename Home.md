@@ -8,3 +8,5 @@
 [YouTube 视频下载](https://github.com/tangshimin/typing-learner/wiki/YouTube-%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD)
 
 [用 FFmpeg 提取 MP3 注意事项](https://github.com/tangshimin/typing-learner/wiki/%E7%94%A8-FFmpeg-%E6%8F%90%E5%8F%96-mp3-%E6%97%B6%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
+
+[编辑单词](https://github.com/tangshimin/typing-learner/wiki/%E7%BC%96%E8%BE%91%E5%8D%95%E8%AF%8D)
