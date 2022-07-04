@@ -10,3 +10,5 @@
 [用 FFmpeg 提取 MP3 注意事项](https://github.com/tangshimin/typing-learner/wiki/%E7%94%A8-FFmpeg-%E6%8F%90%E5%8F%96-mp3-%E6%97%B6%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
 
 [编辑单词](https://github.com/tangshimin/typing-learner/wiki/%E7%BC%96%E8%BE%91%E5%8D%95%E8%AF%8D)
+
+[链接字幕词库](https://github.com/tangshimin/typing-learner/wiki/%E9%93%BE%E6%8E%A5%E5%AD%97%E5%B9%95%E8%AF%8D%E5%BA%93)
