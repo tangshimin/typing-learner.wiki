@@ -14,12 +14,12 @@
 
       然后按回车，输入系统登录密码（密码不会显示），再按回车确定。
 
-   2.3  打开 **系统偏好设置** > **安全性与隐私**将应用来源设定为 **任何来源** 
+   2.3  重新打开 **系统偏好设置** > **安全性与隐私**将应用来源设定为 **任何来源** 
 
 3. 如果你之前已经设置了 **任何来源**，也要打开 **安全性与隐私**  >  **通用**  > 点击左下角的锁，**把锁解开** ，然后再打开终端输入以下命令绕过公证：
 
    ```shell
-   sudo xattr -rd com.apple.quarantine /Applications/typing-learner.app
+   sudo xattr -rd com.apple.quarantine "/Applications/Typing Learner.app"
    ```
 
    输入密码，按回车。
