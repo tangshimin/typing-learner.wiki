@@ -1,4 +1,5 @@
-用 FFmpeg 转换音频格式时，需要注意这一条日志，这条日志表示输出的时长和输入的时长可能会不一致。
+用 FFmpeg 提取音频格式时，需要注意这一条日志，这条日志表示输出的时长和输入的时长可能会不一致。<br>
+如果是从 MKV 中提出字幕和 MP3,字幕的时间轴和 MP3 的时间轴可能对不上。
 ```
 Estimating duration from bitrate, this may be inaccurate
 ```
