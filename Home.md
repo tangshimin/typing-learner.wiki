@@ -12,3 +12,5 @@
 [编辑单词](https://github.com/tangshimin/typing-learner/wiki/%E7%BC%96%E8%BE%91%E5%8D%95%E8%AF%8D)
 
 [链接字幕词库](https://github.com/tangshimin/typing-learner/wiki/%E9%93%BE%E6%8E%A5%E5%AD%97%E5%B9%95%E8%AF%8D%E5%BA%93)
+
+[特殊符号 ♪](https://github.com/tangshimin/typing-learner/wiki/%E7%89%B9%E6%AE%8A%E7%AC%A6%E5%8F%B7-%E2%99%AA)
