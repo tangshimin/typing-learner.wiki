@@ -8,7 +8,7 @@
 
     ![edit-mkv-2](https://user-images.githubusercontent.com/16540656/178134123-3d91fc1f-6545-4ebe-bf3b-dfe74c9b2f22.png)
 
-5. 选择 【Free-form input】,把 `en` 改成 `en-US`,然后点击 OK
+5. 选择 【Free-form input】,如果是美国英语把 `en` 改成 `en-US`,如果是英国英语就改成 `en-GB`,其它国家可以参考 [IETF language tags](https://gist.github.com/traysr/2001377) 然后点击 OK。
 
     ![edit-mkv-3](https://user-images.githubusercontent.com/16540656/178134237-b181fca2-350f-477f-8287-e0671b83b352.png)
 
