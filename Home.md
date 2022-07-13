@@ -15,4 +15,4 @@
 
 [特殊符号 ♪](https://github.com/tangshimin/typing-learner/wiki/%E7%89%B9%E6%AE%8A%E7%AC%A6%E5%8F%B7-%E2%99%AA)
 
-[设置 MKV 文件里的字幕的语言](https://github.com/tangshimin/typing-learner/wiki/%E8%AE%BE%E7%BD%AE-MKV-%E6%96%87%E4%BB%B6%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95%E7%9A%84%E8%AF%AD%E8%A8%80)
+[设置 MKV 文件里的字幕的语言属性](https://github.com/tangshimin/typing-learner/wiki/%E8%AE%BE%E7%BD%AE-MKV-%E6%96%87%E4%BB%B6%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95%E7%9A%84%E8%AF%AD%E8%A8%80)
