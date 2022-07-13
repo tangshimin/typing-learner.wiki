@@ -4,5 +4,5 @@
     
     ![edit-mkv-5](https://user-images.githubusercontent.com/16540656/178650041-edc5d260-2a43-413f-8b7d-28635741666a.png)
 
-
 4. [设置字幕的语言属性](https://github.com/tangshimin/typing-learner/wiki/%E8%AE%BE%E7%BD%AE-MKV-%E6%96%87%E4%BB%B6%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95%E7%9A%84%E8%AF%AD%E8%A8%80)
+5. 点击【开始混流】
