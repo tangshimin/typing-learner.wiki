@@ -4,6 +4,8 @@
 
 [从字幕生成词库](https://github.com/tangshimin/typing-learner/wiki/%E4%BB%8E%E5%AD%97%E5%B9%95%E7%94%9F%E6%88%90%E8%AF%8D%E5%BA%93)
 
+[字幕下载](https://github.com/tangshimin/typing-learner/wiki/%E5%AD%97%E5%B9%95%E4%B8%8B%E8%BD%BD)
+
 [从 MKV 视频生成词库](https://github.com/tangshimin/typing-learner/wiki/%E4%BB%8E-MKV-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E8%AF%8D%E5%BA%93)
 
 [隐藏的快捷键](https://github.com/tangshimin/typing-learner/wiki/%E9%9A%90%E8%97%8F%E7%9A%84%E5%BF%AB%E6%8D%B7%E9%94%AE)
