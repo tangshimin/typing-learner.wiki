@@ -1,3 +1,5 @@
+[Typing Learner QQ群](https://github.com/tangshimin/typing-learner/wiki/Typing-Learner-QQ%E7%BE%A4)
+
 [Typing Learner 已损坏，无法安装的解决方法](https://github.com/tangshimin/typing-learner/wiki/Typing-Learner-%E5%B7%B2%E6%8D%9F%E5%9D%8F%EF%BC%8C%E6%97%A0%E6%B3%95%E5%AE%89%E8%A3%85%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95)
 
 [YouTube 视频下载](https://github.com/tangshimin/typing-learner/wiki/YouTube-%E8%A7%86%E9%A2%91%E4%B8%8B%E8%BD%BD)
