@@ -1,3 +1,5 @@
+从 TED 官网下载的 MP4 视频已经封装了多国语言的字幕，所以不用单独下载字幕，只需要把 MP4 转换成 MKV 即可。
+
 1. 打开 [格式工厂](http://www.pcfreetime.com/formatfactory/CN/index.html),选择 `→ MKV`
 
     ![edit-mkv-6](https://user-images.githubusercontent.com/16540656/178690088-9187f14b-0276-4094-bca3-11170f439408.png)
