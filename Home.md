@@ -32,3 +32,4 @@
 
 [用 FFmpeg 转换字幕格式](https://github.com/tangshimin/typing-learner/wiki/%E7%94%A8-FFmpeg-%E8%BD%AC%E6%8D%A2%E5%AD%97%E5%B9%95%E6%A0%BC%E5%BC%8F)
 
+[内置词库的打开步骤](https://github.com/tangshimin/typing-learner/wiki/内置词库的打开步骤)
